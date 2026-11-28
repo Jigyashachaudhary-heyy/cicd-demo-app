@@ -5,8 +5,8 @@ application = Flask(__name__)
 @application.route("/")
 def home():
     return """
-    <h1>CI/CD Pipeline Successfully Deployed!</h1>
-    <p>Application deployed using AWS CI/CD Pipeline.</p>
+    <h1>Version 2 - CI/CD Auto Deployment Successful!</h1>
+<p>This update was automatically deployed after a GitHub commit.</p>
     """
 
 if __name__ == "__main__":
